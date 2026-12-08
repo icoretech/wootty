@@ -6,7 +6,9 @@
   "semanticCommitType": "deps",
   "semanticCommitScope": "",
   "enabledManagers": ["dockerfile", "github-actions", "gomod", "npm"],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "labels": ["dependencies"],
   "platformAutomerge": false,
   "prHourlyLimit": 0,
