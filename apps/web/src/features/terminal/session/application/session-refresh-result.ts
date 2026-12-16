@@ -23,10 +23,7 @@ export type SessionRefreshResult =
     };
 
 type PollingRefreshResultKind =
-  | "success"
-  | "ignored_failure"
-  | "bootstrap_retry"
-  | "counted_failure";
+  "success" | "ignored_failure" | "bootstrap_retry" | "counted_failure";
 
 export function classifyPollingRefreshResult(
   result: SessionRefreshResult,

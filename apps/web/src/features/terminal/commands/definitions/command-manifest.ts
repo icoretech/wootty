@@ -36,8 +36,7 @@ type ViewportCommandManifestEntry = {
 };
 
 type CommandManifestEntry =
-  | RuntimeCommandManifestEntry
-  | ViewportCommandManifestEntry;
+  RuntimeCommandManifestEntry | ViewportCommandManifestEntry;
 
 export const COMMAND_MANIFEST = [
   {

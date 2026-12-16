@@ -1,6 +1,2 @@
 export type ConnectionStatus =
-  | "connecting"
-  | "connected"
-  | "reconnecting"
-  | "closed"
-  | "error";
+  "connecting" | "connected" | "reconnecting" | "closed" | "error";

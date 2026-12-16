@@ -30,9 +30,7 @@ export type ServerMessage =
   | { type: typeof TERMINAL_SERVER_MESSAGE_TYPE.PONG };
 
 export type TerminalProtocolFailureReason =
-  | "malformed_payload"
-  | "unsupported_type"
-  | "incompatible_version";
+  "malformed_payload" | "unsupported_type" | "incompatible_version";
 
 export const TERMINAL_PROTOCOL_FAILURE_DETAILS = [
   "non_text_frame",
@@ -59,8 +57,7 @@ export type TerminalProtocolFailure = {
 };
 
 type ServerMessageParseResult =
-  | { message: ServerMessage }
-  | { failure: TerminalProtocolFailure };
+  { message: ServerMessage } | { failure: TerminalProtocolFailure };
 
 function malformedPayload(
   detail: TerminalProtocolFailureDetail,
