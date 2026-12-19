@@ -1,7 +1,7 @@
 {
   "name": "wootty",
   "private": true,
-  "version": "0.3.5",
+  "version": "0.3.6",
   "description": "WooTTY: modern web terminal with resilient PTY sessions",
   "packageManager": "pnpm@12.30.1",
   "engines": {

@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.6](https://github.com/icoretech/wootty/compare/wootty-v0.3.5...wootty-v0.3.6) (2026-12-19)
+
+
+### Dependencies
+
+* update dependency @playwright/test to ^1.66.1 ([#380](https://github.com/icoretech/wootty/issues/380)) ([a8e79a2](https://github.com/icoretech/wootty/commit/a8e79a26749fe5d36859a7b84657c57d9d6ccffa))
+* update dependency lucide-react to ^1.94.0 ([#378](https://github.com/icoretech/wootty/issues/378)) ([14a09ef](https://github.com/icoretech/wootty/commit/14a09ef25611e909443608f817082c5ab4a6eeb3))
+* update dependency typescript to ^7.1.2 ([#374](https://github.com/icoretech/wootty/issues/374)) ([e699334](https://github.com/icoretech/wootty/commit/e699334eac89ee7ec34c93b075ad552de6c77258))
+* update pnpm to v12.30.1 ([#379](https://github.com/icoretech/wootty/issues/379)) ([db1b578](https://github.com/icoretech/wootty/commit/db1b578de6eda883ab61b5a67aae86a1049feeb3))
+
 ## [0.3.5](https://github.com/icoretech/wootty/compare/wootty-v0.3.4...wootty-v0.3.5) (2026-12-16)
 
 
