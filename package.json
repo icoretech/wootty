@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.3.5",
   "description": "WooTTY: modern web terminal with resilient PTY sessions",
-  "packageManager": "pnpm@12.29.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=26"
   },
