@@ -5,6 +5,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.6](https://github.com/icoretech/wootty/compare/wootty-v0.3.5...wootty-v0.3.6) (2026-12-26)
+
+
+### Dependencies
+
+* update dependency @babel/core to v8.1.9 ([#382](https://github.com/icoretech/wootty/issues/382)) ([20f223a](https://github.com/icoretech/wootty/commit/20f223a13e53b056925095b2e614704525705fba))
+* update dependency @biomejs/biome to ^2.6.12 ([#386](https://github.com/icoretech/wootty/issues/386)) ([e93bd59](https://github.com/icoretech/wootty/commit/e93bd5951c3f5a5c0d7444cb2bd461258642d810))
+* update dependency @playwright/test to ^1.66.1 ([#380](https://github.com/icoretech/wootty/issues/380)) ([a8e79a2](https://github.com/icoretech/wootty/commit/a8e79a26749fe5d36859a7b84657c57d9d6ccffa))
+* update dependency @vitejs/plugin-react to ^6.4.0 ([#385](https://github.com/icoretech/wootty/issues/385)) ([d3018c1](https://github.com/icoretech/wootty/commit/d3018c176340f88ec4ab1cfd016a9b68cfaf72c4))
+* update dependency lucide-react to ^1.94.0 ([#378](https://github.com/icoretech/wootty/issues/378)) ([14a09ef](https://github.com/icoretech/wootty/commit/14a09ef25611e909443608f817082c5ab4a6eeb3))
+* update dependency lucide-react to ^1.95.0 ([#384](https://github.com/icoretech/wootty/issues/384)) ([aeed273](https://github.com/icoretech/wootty/commit/aeed273efb11f2ef594d39215eece86614bc05ea))
+* update dependency lucide-react to ^1.96.0 ([#387](https://github.com/icoretech/wootty/issues/387)) ([246782a](https://github.com/icoretech/wootty/commit/246782acf28ed4aefe12091303a528eccb3ceaee))
+* update dependency typescript to ^7.1.2 ([#374](https://github.com/icoretech/wootty/issues/374)) ([e699334](https://github.com/icoretech/wootty/commit/e699334eac89ee7ec34c93b075ad552de6c77258))
+* update dependency vite to ^8.4.5 ([#383](https://github.com/icoretech/wootty/issues/383)) ([c3a3718](https://github.com/icoretech/wootty/commit/c3a3718379f0f7c8849867fe80a20c9a20c13b79))
+* update dependency vite to ^8.4.6 ([#388](https://github.com/icoretech/wootty/issues/388)) ([fceea81](https://github.com/icoretech/wootty/commit/fceea810b8b07929828bffa2378a20ef20116492))
+* update pnpm to v12.30.1 ([#379](https://github.com/icoretech/wootty/issues/379)) ([db1b578](https://github.com/icoretech/wootty/commit/db1b578de6eda883ab61b5a67aae86a1049feeb3))
+* update pnpm to v12.31.0 ([#389](https://github.com/icoretech/wootty/issues/389)) ([8ec2b18](https://github.com/icoretech/wootty/commit/8ec2b1863e839fce37235848091b95562a715c28))
+
 ## [0.3.5](https://github.com/icoretech/wootty/compare/wootty-v0.3.4...wootty-v0.3.5) (2026-12-16)
 
 
